@@ -1,1 +1,1 @@
-{"name":"sbp-windows-ci-test","version":"1.0.1","private":true,"scripts":{"test":"node test-wrapper.mjs","benchmark":"node -e \"console.log(\x27benchmark atlandi\x27)\""}}
+{"name":"sbp-windows-ci-test","version":"1.0.2","private":true,"scripts":{"test":"node test-wrapper.mjs","benchmark":"node -e \"console.log(1)\""}}
